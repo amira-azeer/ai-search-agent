@@ -6,7 +6,3 @@ venv/
 
 # Python cache
 __pycache__/
-
-# IDE settings
-.vscode/
-.idea/
